@@ -1,0 +1,19 @@
+{
+  "source_dir": "outputs/preprocessing",
+  "output_dir": "outputs/connectivity",
+  "bands_hz": {
+    "delta": [1.0, 4.0],
+    "theta": [4.0, 8.0],
+    "alpha": [8.0, 13.0],
+    "beta": [13.0, 30.0],
+    "low_gamma": [30.0, 40.0]
+  },
+  "iir_order": 4,
+  "phase_decimation": 2,
+  "wpli_dpss_NW": 2.5,
+  "wpli_dpss_tapers": 4,
+  "wpli_min_nonoverlap_windows": 2,
+  "require_saved_clean_raw": true,
+  "validate_original_windows": true,
+  "save_window_plv": true
+}
